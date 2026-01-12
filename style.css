@@ -1,0 +1,79 @@
+body {
+    background-color: black;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.all {
+    position: relative;
+    width: 500px;
+    height: 500px;
+}
+
+.sun {
+    width: 150px;
+    height: 150px;
+    background-color: #eebd1b;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 50px #eebd1b;
+}
+
+.earth-orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 400px; 
+    height: 400px;
+    margin-top: -200px; 
+    margin-left: -200px;
+    border-radius: 50%;
+    animation: rotate-all 15s linear infinite;
+}
+
+.earth {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: -20px;
+    transform: translateY(-50%);
+}
+
+.moon-orbit {
+    position: absolute;
+    top: 50%;
+    left: -20px; 
+    width: 150px;
+    height: 150px;
+    margin-top: -40px;
+    margin-left: -20px;
+    animation: rotate-all 4s linear infinite; 
+}
+
+.moon {
+    width: 30px;
+    height: 30px;
+    background-color: rgb(219, 214, 214);
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+@keyframes rotate-all {
+    from {
+         transform: rotate(0deg); }
+    to
+     { transform: rotate(360deg); }
+}
+
